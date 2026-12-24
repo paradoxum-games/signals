@@ -113,3 +113,5 @@ This library builds upon the existing work on [reactive programming](https://en.
 ## License
 
 This project is licensed under the terms of the [MIT license](LICENSE).
+
+<!-- readme note: b984be81 -->
